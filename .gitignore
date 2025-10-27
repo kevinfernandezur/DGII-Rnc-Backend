@@ -1,0 +1,22 @@
+# build / bin / obj
+bin/
+obj/
+out/
+*.user
+*.suo
+
+# logs
+*.log
+logs/
+
+# secrets locales
+appsettings.Development.json
+
+# Rider / VSCode / VS
+.vscode/
+.idea/
+*.userprefs
+
+# sistema
+*.DS_Store
+Thumbs.db
